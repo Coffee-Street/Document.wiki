@@ -9,7 +9,7 @@
 **0.  [Home](https://github.com/Coffee-Street/Document/wiki)**
 
 **1. 서비스**
-* [서비스 상세](https://github.com/Coffee-Street/Document/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%83%81%EC%84%B8)
+* [서비스 상세](https://github.com/Coffee-Street/Document/wiki/서비스-상세)
 * [사용 가이드](https://github.com/Coffee-street/Document/wiki/사용-가이드)
 * [기술 상세]()
 
