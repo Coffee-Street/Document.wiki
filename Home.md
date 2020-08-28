@@ -11,7 +11,7 @@
 **1. 서비스**
 * [서비스 상세](https://github.com/Coffee-Street/Document/wiki/서비스-상세)
 * [사용 가이드](https://github.com/Coffee-street/Document/wiki/사용-가이드)
-* [기술 상세]()
+* [기술 상세](https://github.com/Coffee-street/Document/wiki/기술-상세)
 
 **2. 디자인**
 * [BI]()
