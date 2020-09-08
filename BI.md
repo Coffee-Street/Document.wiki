@@ -6,7 +6,7 @@
 
 * Primary Color : PANTONE2728C
 * Sub Color : PANTONE7527C
-* sub Color : #FFFFFF
+* Sub Color : #FFFFFF
 
 ## 🌷Font
 
