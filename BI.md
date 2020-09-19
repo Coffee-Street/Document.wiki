@@ -1,8 +1,8 @@
-## 🌷Logo
+## ☕Logo
 ![brand logo](https://raw.githubusercontent.com/Coffee-Street/Document/master/assets/Image/0_brand_logo.png)
 ![brand letter](https://raw.githubusercontent.com/Coffee-Street/Document/master/assets/Image/0_brand_lettering.png)
 
-## 🌷Brand Color
+## ☕Brand Color
 ![brand color](https://raw.githubusercontent.com/Coffee-Street/Document/master/assets/Image/0_brand_color.png)
 * BLUE_primary color
   - #0047bb
@@ -19,11 +19,11 @@
   - #ffffff
 
 
-## 🌷Font
+## ☕Font
 
 * Noto Sans CJK
 
-## 🌷Tone & Manner
+## ☕Tone & Manner
 
 * 친근한
 * 신뢰감 있는
