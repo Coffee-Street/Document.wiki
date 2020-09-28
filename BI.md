@@ -1,9 +1,9 @@
 ## ☕Logo
-![brand logo](https://raw.githubusercontent.com/Coffee-Street/Document/master/assets/Image/logo/0_brand_logo.png)
-![brand letter](https://raw.githubusercontent.com/Coffee-Street/Document/master/assets/Image/logo/0_brand_lettering.png)
+![brand logo](https://raw.githubusercontent.com/Coffee-Street/Document/master/assets/Branding/design/logo/0_brand_logo.png)
+![brand letter](https://raw.githubusercontent.com/Coffee-Street/Document/master/assets/Branding/design/logo/0_brand_lettering.png)
 
 ## ☕Brand Color
-![brand color](https://raw.githubusercontent.com/Coffee-Street/Document/master/assets/Image/color/0_brand_color.png)
+![brand color](https://raw.githubusercontent.com/Coffee-Street/Document/master/assets/Branding/design/color/0_brand_color.png)
 * BLUE_primary color
   - #0047bb
   - R0 G71 B187
