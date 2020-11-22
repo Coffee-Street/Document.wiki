@@ -10,4 +10,5 @@
 
 ## 🌈UI ProtoType
 
-* 각종 UI 사진 및, Publishing URL
+* UI 사진은 사용가이드 참고
+* xd link : https://github.com/Coffee-Street/Document/raw/master/assets/Branding/UI_UX/0_ui_ux.xd
