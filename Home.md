@@ -1,4 +1,4 @@
-![brand logo](https://raw.githubusercontent.com/Coffee-Street/Document/master/assets/Branding/design/logo/0_brand_logo.png)
+![brand logo](https://raw.githubusercontent.com/Coffee-Street/Document/master/assets/Branding/design/logo/1_brand_logo.png)
 
 ### 목차
 
