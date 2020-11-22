@@ -1,6 +1,6 @@
 ## ☕Logo
-![brand logo](https://raw.githubusercontent.com/Coffee-Street/Document/master/assets/Branding/design/logo/0_brand_logo.png)
-![brand letter](https://raw.githubusercontent.com/Coffee-Street/Document/master/assets/Branding/design/logo/0_brand_lettering.png)
+![brand logo](https://raw.githubusercontent.com/Coffee-Street/Document/master/assets/Branding/design/logo/1_brand_logo.png)
+![brand letter](https://raw.githubusercontent.com/Coffee-Street/Document/master/assets/Branding/design/logo/2_brand_logo.png)
 
 ## ☕Brand Color
 ![brand color](https://raw.githubusercontent.com/Coffee-Street/Document/master/assets/Branding/design/color/0_brand_color.png)
@@ -21,7 +21,9 @@
 
 ## ☕Font
 
-* Noto Sans CJK
+* DIN 2014 regular
+* KoPubWorld돋움체 Bold
+* KoPubWorld돋움체 Medium
 
 ## ☕Tone & Manner
 
